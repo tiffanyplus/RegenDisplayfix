@@ -1,0 +1,6 @@
+## Interface: 30300
+## Title: RegenDisplayfix
+## Notes: fix mana regen for gear and buffs not included
+## Author: linxz
+## Version: 1.0
+RegenDisplayfix.lua
